@@ -46,7 +46,7 @@ git clone https://github.com/Silas-N-Schlax/rm-prework-odin-substrings.git
 Navigate to the project directory:
 
 ```bash
-cd rm-prework-odin-substrings.git
+cd rm-prework-odin-substrings
 ```
 
 Rub `ruby lib/substrings.rb` in your terminal.
